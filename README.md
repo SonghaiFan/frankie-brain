@@ -4,47 +4,60 @@
 
 <p align="center">用舒尔特方格与快速算术练习，训练注意力、速度和准确度。</p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-brain/">Introduction / 项目介绍</a> · <a href="https://brain-training-game.vercel.app">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 使用指南</a></p>
+<p align="center"><a href="https://songhaifan.github.io/frankie-brain/">Introduction / 项目介绍</a> · <a href="https://brain-training-game.vercel.app">Open app / 打开应用</a> · <a href="https://github.com/SonghaiFan/frankie-brain/issues">Issues</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Brain — actual application interface"></p>
 
-## What it does / 可以做什么
+## Quick Start / 本地运行
 
-- Practice attention with configurable Schulte grids, symbols and ordering.<br>自定义舒尔特方格的大小、符号与顺序，练习注意力。
-- Work through timed Quick Math sessions.<br>完成限时 Quick Math 算术练习。
-- Review local history, result charts and Schulte replays.<br>查看本地历史、成绩图表与舒尔特回放。
+Requires Node.js and npm. No model API key is needed to run either training module locally (`.env.example` only holds optional template placeholders).
 
-## Run locally / 本地运行
+需要 Node.js 与 npm。本地运行两个训练模块无需任何模型 API key（`.env.example` 仅保留可选模板占位项）。
 
 ```sh
+git clone https://github.com/SonghaiFan/frankie-brain.git
+cd frankie-brain
 npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite. Training does not require a model API key.
+Open `http://localhost:3000` (or the URL printed by Vite). All results and custom presets are stored in browser local storage.
 
-打开 Vite 输出的本地地址。训练不需要模型 API key。
+打开 `http://localhost:3000`（或 Vite 输出的地址）。训练记录与自定义预设保存在当前浏览器的本地存储中。
 
-## Before you start / 开始之前
+## Architecture & Structure / 技术栈与目录结构
 
-History stays in this browser and on this origin. It does not automatically transfer to another address or to the iOS version.
+Built with React, TypeScript, Vite, Tailwind CSS, Motion, Visx charts, `use-sound`, and `canvas-confetti`.
 
-历史记录保存在当前浏览器和当前站点，不会自动同步到其他地址或 iOS 版。
+采用 React、TypeScript、Vite、Tailwind CSS、Motion、Visx 图表、`use-sound` 与 `canvas-confetti` 构建。
 
-## For developers / 开发说明
+- `src/components/games/` — `SchulteGame.tsx`, `MathGame.tsx`, and Schulte board/menu/core logic under `schulte/`.<br>`src/components/games/` — 舒尔特方格（`SchulteGame.tsx`）、快速算术（`MathGame.tsx`）以及 `schulte/` 核心与棋盘组件。
+- `src/components/charts/` — Visx-based `HistoryStepChart`, `NumberBarChart`, and `ReactionBoxPlotChart`.<br>`src/components/charts/` — 基于 Visx 的历史步进图、数字柱状图与反应时间箱线图。
+- `src/components/` — `BrainTrainer`, `GameShell`, `ResultScreen`, `SchulteReplay`, `HistorySection`, stats views, and UI primitives (`ui/`).<br>`src/components/` — 训练容器、结果页、舒尔特回放、历史统计与基础 UI 组件（`ui/`）。
+- `src/utils/` & `src/types.ts` — Schulte preset configuration (`schulteConfig.ts`) and shared TypeScript types.<br>`src/utils/` 与 `src/types.ts` — 舒尔特预设配置与共享类型定义。
+- `docs/` & `site/` — [Project guide](docs/guide.md), README assets, and the standalone GitHub Pages generator.<br>`docs/` 与 `site/` — [项目指南](docs/guide.md)、README 素材以及独立的 GitHub Pages 生成脚本。
 
-```sh
-npm run lint
-npm run build
-```
+## Development & Testing / 开发与测试
 
-[Project guide / 项目指南](docs/guide.md) · [Artwork / 视觉素材](docs/readme/README.md)
+| Command / 命令 | Script / 实际脚本 | Description / 说明 |
+| --- | --- | --- |
+| `npm run dev` | `vite --port=3000 --host=0.0.0.0` | Start Vite dev server on port 3000 / 在 3000 端口启动开发服务器 |
+| `npm run lint` | `tsc --noEmit` | Run TypeScript type checking / 执行 TypeScript 类型检查 |
+| `npm run build` | `vite build` | Build the production bundle into `dist/` / 构建生产包到 `dist/` |
+| `npm run preview` | `vite preview` | Preview the production build locally / 本地预览生产构建结果 |
+| `npm run clean` | `rm -rf dist` | Remove the `dist/` build output / 清理 `dist/` 构建产物 |
 
-## License / 许可
+## Contributing / 参与贡献
 
-Original code is available under the [MIT license](LICENSE). Some assets keep their own licences; see [third-party notices](THIRD_PARTY_NOTICES.md).
+1. Fork this repository and create a branch from `main`.<br>Fork 本仓库并从 `main` 创建开发分支。
+2. Run `npm run lint` and `npm run build` to verify TypeScript types and the production bundle.<br>提交前运行 `npm run lint` 与 `npm run build`，确保类型检查和构建通过。
+3. Open a pull request explaining the change and how it was verified.<br>发起 Pull Request，说明改动内容与验证方式。
 
-原创代码采用 [MIT 许可](LICENSE)。部分素材保留各自的许可，见[第三方声明](THIRD_PARTY_NOTICES.md)。
+## License / 许可证
+
+Original code is licensed under the [MIT License](LICENSE). Third-party assets retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+原创代码采用 [MIT 许可证](LICENSE)。第三方素材保留各自许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ---
 
