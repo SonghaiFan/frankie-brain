@@ -2,17 +2,19 @@
 
 <p align="center"><b>Short Schulte-grid and arithmetic sessions for practicing attention, speed and accuracy.</b></p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-brain/">Introduction</a> · <a href="https://brain-training-game.vercel.app">Open app</a> · <a href="docs/guide.md">Guide</a> · <a href="README.zh-CN.md">中文</a></p>
+<p align="center">用舒尔特方格与快速算术练习，训练注意力、速度和准确度。</p>
+
+<p align="center"><a href="https://songhaifan.github.io/frankie-brain/">Introduction / 项目介绍</a> · <a href="https://brain-training-game.vercel.app">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 使用指南</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Brain — actual application interface"></p>
 
-## What it does
+## What it does / 可以做什么
 
-- Practice attention with configurable Schulte grids, symbols and ordering.
-- Work through timed Quick Math sessions.
-- Review local history, result charts and Schulte replays.
+- Practice attention with configurable Schulte grids, symbols and ordering.<br>自定义舒尔特方格的大小、符号与顺序，练习注意力。
+- Work through timed Quick Math sessions.<br>完成限时 Quick Math 算术练习。
+- Review local history, result charts and Schulte replays.<br>查看本地历史、成绩图表与舒尔特回放。
 
-## Run locally
+## Run locally / 本地运行
 
 ```sh
 npm ci
@@ -21,22 +23,28 @@ npm run dev
 
 Open the local URL printed by Vite. Training does not require a model API key.
 
-## Before you start
+打开 Vite 输出的本地地址。训练不需要模型 API key。
+
+## Before you start / 开始之前
 
 History stays in this browser and on this origin. It does not automatically transfer to another address or to the iOS version.
 
-## For developers
+历史记录保存在当前浏览器和当前站点，不会自动同步到其他地址或 iOS 版。
+
+## For developers / 开发说明
 
 ```sh
 npm run lint
 npm run build
 ```
 
-[Project guide](docs/guide.md) · [Artwork](docs/readme/README.md)
+[Project guide / 项目指南](docs/guide.md) · [Artwork / 视觉素材](docs/readme/README.md)
 
-## License
+## License / 许可
 
 Original code is available under the [MIT license](LICENSE). Some assets keep their own licences; see [third-party notices](THIRD_PARTY_NOTICES.md).
+
+原创代码采用 [MIT 许可](LICENSE)。部分素材保留各自的许可，见[第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ---
 
