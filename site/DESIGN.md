@@ -1,8 +1,8 @@
-# Brain web: behind the grid
+# Brain: behind the grid
 
 Dedicated single-App editorial design, revised 2026-12-02 to follow the user's
 direction: the introduction adds knowledge behind the App rather than repeating
-its interface. Only Frankie Brain web is owned by this agent; native iOS is separate.
+its interface. Brain web and native iOS are variants of one product, published together in this canonical repository.
 
 ## Purpose
 
@@ -43,7 +43,7 @@ no entrance effects, fake dashboard, carousel, playable task or perpetual motion
 
 Each chapter gives the reader something beyond a feature description. Citations
 sit next to the relevant claims. The page is not a literature review, game tutorial
-or medical page. Native architecture is left to the separately owned iOS introduction.
+or medical page. Native timing, touch boundaries, haptics and archive policy extend the same argument, rather than forming a second hero or repeated feature catalogue.
 
 ## Preservation and engineering
 
@@ -78,4 +78,26 @@ or medical page. Native architecture is left to the separately owned iOS introdu
 - Lighthouse is not installed; no performance score is claimed.
 
 No application behavior, dependencies, environment values, user practice history
-or native iOS files changed. No commit, push or deployment was performed.
+or native iOS files changed. Publication is now authorized for the unified site after local acceptance; application code remains untouched.
+
+
+## Canonical product consolidation
+
+One opening image and one primary Open web app action remain. A quieter iOS
+source/Xcode entry is visible beside it; header Web/iOS anchors remain visible
+at phone widths. Local family-footer API links also target the consolidated Tarot #api section. The brand says Brain without a WEB badge. Native lifecycle
+belongs with honest measurement (`#ios`), touch boundaries with event replay
+(`#ios-replay`), and atomic files with browser storage. Haptic/audio detail is
+optional reading. `#ios-start` opens the shared source disclosure automatically.
+No generated link points to the retired native Pages host. Native source links
+are pinned; the build reads no sibling files. The four-chapter structure remains.
+
+Own isolated browser acceptance, task41, 2026-12-02: EN and ZH at 1440/390/320,
+reduced motion throughout and Chinese dark mode, all have zero horizontal
+overflow, no broken images, one content image, all local anchors present, and
+native source disclosure opened correctly. English light/Chinese dark 390px
+screenshots visually inspected. User tabs were not selected or changed.
+
+Keyboard Enter on the header iOS link reached #ios at 40px from the viewport top;
+#ios-replay reached the same reading margin. Reduced-motion scroll is auto.
+Desktop dark opening and native replay chapter were also visually inspected.

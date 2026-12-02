@@ -85,3 +85,23 @@ The introduction now adds the knowledge behind the App. It opens with exactly on
 Preserved anchors: `#screens` is the opening App visual; `#games` and `#demo` lead to the task-rules essay; `#use` discusses what a score means; `#start` opens source/local-running details. Existing screenshots and `demo.gif` remain unchanged in `site/assets/` for provenance, but only `grid-current.png` appears in the page body. Do not restore the old UI toys when updating the original renderer or `demo.js`.
 
 When app algorithms or persistence change, audit `RESEARCH.md`, the bilingual text in `redesign.py` and the direct source links together. Distinguish confirmed implementation from interpretation; do not invent author motives, Schulte origin history, timing guarantees or cognitive/health outcomes. Test both language routes, reading links, `#start`, one main image, zero practice controls, focus, contrast and responsive overflow at desktop/390px/320px. No application or native iOS files are modified.
+
+
+## One canonical Brain product site (current)
+
+Web and iOS now share this EN/ZH introduction at
+https://songhaifan.github.io/frankie-brain/. There is no separate iOS Pages
+publication or redirect. The visible brand is Brain; Web/iOS navigation denotes
+variants. `#ios` explains native active-interval timing, `#ios-replay` explains
+recorded layouts and touch boundaries, and `#ios-start` opens native source/Xcode
+instructions inside the shared source disclosure. Link native source to GitHub,
+never the retired native Pages host. Browser and native data remain separate.
+
+The build is self-contained: native findings and pinned source links live in
+`redesign.py` and `RESEARCH.md`; never read a sibling checkout during CI. Keep
+exactly one real opening capture and no duplicated native App UI. Audit Swift
+source links when native implementation changes. Preserve lifecycle/termination,
+atomic-write/failure and browser-origin boundaries; do not promise App Store
+distribution, sync or recovery. Validate both languages at 1440/390/320 with dark
+and reduced-motion preferences, Web/iOS links and all three native anchors before
+publishing a site-only commit through the existing Pages workflow.

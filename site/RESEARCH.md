@@ -1,4 +1,4 @@
-# Behind Frankie Brain web
+# Behind Frankie Brain: one product, two implementations
 
 Research date: 2026-12-02. App source inspected at commit
 `91f91bc35c8aab153603cd831db14ff0caab543d`; the landing changes do not alter
@@ -68,7 +68,7 @@ replay controls belong in that narrative.
 
 Exactly one authentic app image at the opening. The collected screenshots and
 GIF remain in the inventory as provenance, but are not repeated in the reading
-narrative. The native iOS page covers native architecture separately.
+narrative. The canonical Brain page integrates native architecture into these same four chapters; no independent iOS Pages site is required.
 
 ## Research method
 
@@ -78,3 +78,28 @@ an inaccessible identity endpoint. No secondary commentary was used. No paid
 calls, user history or environment credentials were accessed. The research
 skill's default background delegation was superseded by the user's explicit
 one-agent-per-App requirement.
+
+
+## Shared product and native evidence (2026-12-02)
+
+The canonical introduction owns both variants. Native evidence was read from the
+sibling source and research notes, but all published text and fixed source links
+are stored here: the static build needs no sibling checkout.
+Native revision: `7b737799a7e6593b3914f8888836ccf864779252`.
+
+| Claim | Status | Direct evidence |
+| --- | --- | --- |
+| Native timing accumulates active intervals; pause folds the current interval, and scene inactivity pauses the session. Default time source is system uptime. No precision benchmark is claimed. | Confirmed implementation | [RoundClock](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/Core/Models.swift#L195-L202), [pause/resume](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/App/GameSession.swift#L175-L193), [scene observation](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/Views/SessionView.swift#L52), [Apple systemUptime](https://developer.apple.com/documentation/foundation/processinfo/systemuptime), [Apple ScenePhase](https://developer.apple.com/documentation/swiftui/scenephase) |
+| Native taps preserve pre-tap layouts and normalized positions; touch samples mark new strokes. Replay reconstructs boards and does not interpolate across stroke boundaries. | Confirmed implementation | [record types](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/Core/Models.swift#L83-L103), [recording](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/App/GameSession.swift#L93-L125), [replay](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/Views/ReplayView.swift#L12-L33) |
+| Native sound/haptic preferences are independent; feedback uses UIKit generators and synthesized tones. Ambient audio mixes with other audio and is silenced by Silent switch. Hardware affects haptics. | Confirmed source/platform context, no universal output guarantee | [Feedback.swift](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/App/Feedback.swift), [Apple feedback generators](https://developer.apple.com/documentation/uikit/uifeedbackgenerator), [Apple ambient audio](https://developer.apple.com/documentation/avfaudio/avaudiosession/category-swift.struct/ambient) |
+| Native completed results go to a versioned Application Support JSON archive using atomic writing. Open/decode failure disables writes to preserve the file; new results remain in memory. This is not recovery or backup. | Confirmed implementation | [TrainingStore](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/App/TrainingStore.swift#L11-L66), [Apple atomic writing](https://developer.apple.com/documentation/foundation/nsdata/writingoptions/atomic) |
+| Unfinished native sessions are ephemeral; browser history and native archive do not synchronize. | Confirmed source boundary | [session end](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/Sources/App/GameSession.swift#L201-L210), TrainingStore and browser persistence above |
+| Native source runs through FrankBrain.xcodeproj and targets iOS17+. | Confirmed project entry; distribution unknown | [native README](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/README.md), [project.yml](https://github.com/SonghaiFan/frankie-brain-ios/blob/7b737799a7e6593b3914f8888836ccf864779252/project.yml) |
+
+Interpretation: timing, touch boundaries and archive failure handling are examples
+of the information an implementation chooses to preserve. This connects both
+variants into one argument; it is not an invented founder motivation or a claim
+of complete feature parity. App Store availability, cross-version replay import,
+automatic sync and recovery guarantees are unknown or unsupported and unclaimed.
+Apple Markdown documentation was verified directly; no clinical or distribution
+compliance audit was performed. Existing cognition-study limitation remains intact.
