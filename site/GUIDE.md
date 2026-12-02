@@ -48,9 +48,9 @@ If the branch or repository owner changes, update `project.json`, the workflow b
 
 The app signature uses `public/frankie-signature.svg`, copied from the approved `docs/readme/assets/frankie.svg`. It links to this introduction page. / 应用签名使用已确认的系列 SVG，并链接到介绍页。
 
-## App-specific content and demo / 应用专属内容与演示
+## App-specific source and historical captures / 应用源码与既有截图
 
-The introduction now uses `site/content.json` for both languages; it does not turn the README feature list into the page. Keep English and Chinese entries together. / 介绍页使用独立双语内容，不再直接复制 README 功能列表。
+The original renderer uses `site/content.json` for its bilingual build; the final editorial companion is composed by `redesign.py`. Read the current editorial section below before changing visible content. Historical captures and earlier demo source remain available for provenance, not as a second version of the App. / 原构建器保留双语内容来源，最终知识型介绍由 `redesign.py` 生成；修改可见内容前请阅读下方当前说明。既有截图与旧演示源码保留作来源记录，不在介绍页重复制作应用。
 
 | Changed app area / 应用变化 | Update / 对应更新 |
 | --- | --- |
@@ -75,3 +75,13 @@ These four files are copied explicitly by `build.py`; changing `project.json` al
 ## Signature wordmark
 
 Use the approved `docs/readme/assets/frankie.svg` for the intro header, copied to `media/signature.svg`. Keep the product name separate; do not replace Frankie with a typed font. Guitar tints the SVG via a CSS mask to match the instrument palette. The app uses the identical approved `public/frankie-signature.svg`. Refresh screenshots if the visible app header changes.
+
+## Editorial companion (2026-12-02, current direction)
+
+The introduction now adds the knowledge behind the App. It opens with exactly one immersive real App capture and the App link; the remaining chapters explain rule construction, score interpretation, event reconstruction and browser-origin persistence. The user explicitly superseded the practice-led draft: no playable grids, arithmetic inputs, screenshot galleries or recording chapters remain in the narrative.
+
+`RESEARCH.md` is the claim ledger, with exact app-source references and primary external citations. `DESIGN.md` describes the independent reading design. `redesign.py` composes both languages after the original build, preserving metadata, approved branding and family links. `landing.css` owns the reading layout and light/dark tokens; `landing.js` only opens disclosures for deep links. CSS/JS URLs use content hashes.
+
+Preserved anchors: `#screens` is the opening App visual; `#games` and `#demo` lead to the task-rules essay; `#use` discusses what a score means; `#start` opens source/local-running details. Existing screenshots and `demo.gif` remain unchanged in `site/assets/` for provenance, but only `grid-current.png` appears in the page body. Do not restore the old UI toys when updating the original renderer or `demo.js`.
+
+When app algorithms or persistence change, audit `RESEARCH.md`, the bilingual text in `redesign.py` and the direct source links together. Distinguish confirmed implementation from interpretation; do not invent author motives, Schulte origin history, timing guarantees or cognitive/health outcomes. Test both language routes, reading links, `#start`, one main image, zero practice controls, focus, contrast and responsive overflow at desktop/390px/320px. No application or native iOS files are modified.
