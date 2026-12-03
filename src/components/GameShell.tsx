@@ -51,12 +51,11 @@ export const GameShell: React.FC<GameShellProps> = ({
         {children}
       </div>
 
-      {/* Footer Info */}
-      <div className="mt-3 sm:mt-6 text-center h-6 sm:h-8 shrink-0">
-        <p className="text-[10px] font-medium text-ink-lighter max-w-xs mx-auto uppercase tracking-widest">
-          <a href="https://github.com/SonghaiFan" style={{ fontSize: 13, letterSpacing: "normal", textTransform: "none", whiteSpace: "nowrap", padding: "4px", color: "#626262" }}>songhai fan/范松海</a>
-        </p>
-      </div>
+      {!onBack && (
+        <footer className="mt-3 shrink-0 text-center text-xs text-ink-light sm:mt-5">
+          <a href="https://github.com/SonghaiFan" className="inline-block py-1 hover:underline">Made by Songhai Fan</a>
+        </footer>
+      )}
 
     </div>
   </div>
