@@ -4,7 +4,7 @@
 
 <p align="center">用舒尔特方格与快速算术练习，训练注意力、速度和准确度。</p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-brain/">Introduction / 项目介绍</a> · <a href="https://brain-training-game.vercel.app">Open app / 打开应用</a> · <a href="https://github.com/SonghaiFan/frankie-brain/issues">Issues</a></p>
+<p align="center"><a href="https://brain-training-game.vercel.app">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 指南</a> · <a href="https://github.com/SonghaiFan/frankie-brain/issues">Issues</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Brain — actual application interface"></p>
 
@@ -24,6 +24,14 @@ npm run dev
 Open `http://localhost:3000` (or the URL printed by Vite). All results and custom presets are stored in browser local storage.
 
 打开 `http://localhost:3000`（或 Vite 输出的地址）。训练记录与自定义预设保存在当前浏览器的本地存储中。
+
+## Practice and replay / 练习与回放
+
+In a Schulte round, find the next target on a shuffled grid. Changing the grid size or sequence changes the task you are timing. Quick Math builds division questions by multiplying a divisor and an integer quotient before hiding one part.
+
+舒尔特方格记录完成指定序列所用的时间，速算记录正确题数。Brain · iOS 在切到后台时暂停计时，并记录点击前的棋盘，让回放能还原当时看到的格子。
+
+[Brain · iOS build guide / 原生版运行指南](https://github.com/SonghaiFan/frankie-brain-ios#readme)
 
 ## Architecture & Structure / 技术栈与目录结构
 
