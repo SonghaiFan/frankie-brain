@@ -31,7 +31,7 @@ In a Schulte round, find the next target on a shuffled grid. Changing the grid s
 
 舒尔特方格记录完成指定序列所用的时间，速算记录正确题数。Brain · iOS 在切到后台时暂停计时，并记录点击前的棋盘，让回放能还原当时看到的格子。
 
-[Brain · iOS build guide / 原生版运行指南](https://github.com/SonghaiFan/frankie-brain-ios#readme)
+[Brain · iOS replay / 原生版回放截图](site/assets/replay-current.png)
 
 ## Architecture & Structure / 技术栈与目录结构
 
